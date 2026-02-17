@@ -1,0 +1,30 @@
+{
+  "name": "tom-2",
+  "version": "1.0.0",
+  "license": "CC0-1.0",
+  "attribution": "Samples from VCSL (https://github.com/sgossner/VCSL)",
+  "samples": {
+    "mallet_hitm_v2_rr1": "mallet/TomL_HitM_v2_rr1_Mid.wav",
+    "mallet_hitm_v2_rr2": "mallet/TomL_HitM_v2_rr2_Mid.wav",
+    "mallet_hitm_v3_rr1": "mallet/TomL_HitM_v3_rr1_Mid.wav",
+    "mallet_hitm_v3_rr2": "mallet/TomL_HitM_v3_rr2_Mid.wav",
+    "mallet_hitm_v4_rr1": "mallet/TomL_HitM_v4_rr1_Mid.wav",
+    "mallet_hitm_v4_rr2": "mallet/TomL_HitM_v4_rr2_Mid.wav",
+    "mallet_rollm_v1_rr1": "mallet/TomL_RollM_v1_rr1_Mid.wav",
+    "mallet_rollm_v2_rr1": "mallet/TomL_RollM_v2_rr1_Mid.wav",
+    "rimfls_rr2": "TomL_rimFLS_rr2_Mid.wav",
+    "rimfls_rr4": "TomL_rimFLS_rr4_Mid.wav",
+    "rims_v2_rr1": "TomL_rimS_v2_rr1_Mid.wav",
+    "rims_v2_rr2": "TomL_rimS_v2_rr2_Mid.wav",
+    "rims_v4_rr1": "TomL_rimS_v4_rr1_Mid.wav",
+    "rims_v4_rr2": "TomL_rimS_v4_rr2_Mid.wav",
+    "stick_hits_v2_rr1": "stick/TomL_HitS_v2_rr1_Mid.wav",
+    "stick_hits_v2_rr2": "stick/TomL_HitS_v2_rr2_Mid.wav",
+    "stick_hits_v3_rr1": "stick/TomL_HitS_v3_rr1_Mid.wav",
+    "stick_hits_v3_rr2": "stick/TomL_HitS_v3_rr2_Mid.wav",
+    "stick_hits_v4_rr1": "stick/TomL_HitS_v4_rr1_Mid.wav",
+    "stick_hits_v4_rr2": "stick/TomL_HitS_v4_rr2_Mid.wav",
+    "stick_rolls_v1_rr1": "stick/TomL_RollS_v1_rr1_Mid.wav",
+    "stick_rolls_v2_rr1": "stick/TomL_RollS_v2_rr1_Mid.wav"
+  }
+}
